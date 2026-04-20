@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [SauceDemo Shopping Flow Test Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="SauceDemo Complete Shopping Flow Test(failed)" verbose="0">
+    <parameter name="DatasheetName" value="ZIFAIPortal"/>
+    <classes>
+      <class name="com.saucedemoautomation.TestCases.Shopping_Flow_with_Cart_Management">
+        <methods>
+          <include name="endReport"/>
+          <include name="Shopping_Flow_with_Cart_Management"/>
+          <include name="extentReportSetup"/>
+          <include name="getResult"/>
+          <include name="initializeTestBaseSetup"/>
+        </methods>
+      </class> <!-- com.saucedemoautomation.TestCases.Shopping_Flow_with_Cart_Management -->
+    </classes>
+  </test> <!-- SauceDemo Complete Shopping Flow Test(failed) -->
+</suite> <!-- Failed suite [SauceDemo Shopping Flow Test Suite] -->

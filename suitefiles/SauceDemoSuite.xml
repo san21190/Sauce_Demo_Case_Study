@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="SauceDemo Shopping Flow Test Suite">
+
+
+    <test name="SauceDemo Complete Shopping Flow Test">
+        <parameter name="DatasheetName" value="SauceDemo"/>
+        <classes>
+            <class name="com.saucedemoautomation.TestCases.Shopping_Flow_with_Cart_Management"/>
+        </classes>
+    </test>
+
+    <test name="Social Media Icon Redirection Validation Test">
+        <parameter name="DatasheetName" value="SauceDemo"/>
+        <classes>
+            <class name="com.saucedemoautomation.TestCases.Social_Media_Icon_Redirection_Validation"/>
+        </classes>
+    </test>
+
+    <test name="Product Sorting Validation Test">
+        <parameter name="DatasheetName" value="SauceDemo"/>
+        <classes>
+            <class name="com.saucedemoautomation.TestCases.Product_Sorting_Validation"/>
+        </classes>
+    </test>
+
+
+</suite>

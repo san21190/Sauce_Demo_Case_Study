@@ -1,0 +1,7 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 1, Errors: 0, Skipped: 2, Time elapsed: 1.707 s <<< FAILURE! - in TestSuite
+com.saucedemoautomation.TestCases.Shopping_Flow_with_Cart_Management.initializeTestBaseSetup[ZIFAIPortal](0)  Time elapsed: 1.43 s  <<< FAILURE!
+java.lang.NoSuchFieldError: DEFAULT
+
